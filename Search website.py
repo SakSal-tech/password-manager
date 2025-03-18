@@ -28,7 +28,7 @@ web_text.grid(row=1, column=1)
 web_text.focus()
 user_text = Entry(width=21)
 user_text.grid(row=2, column=1)
-user_text.insert(2, "saksalad@gmail.com")
+user_text.insert(2, "abc@gmail.com")
 pass_text = Entry(width=21)
 pass_text.grid(row=3, column=1)
 
