@@ -5,6 +5,19 @@ MyPass is a desktop password manager built with Python that allows users to gene
 
 The application provides a simple graphical interface and focuses on secure password creation, usability, and safe handling of stored data.
 
+## Technologies Used
+
+Python
+
+Tkinter — desktop GUI
+
+JSON — structured local data storage
+
+Random module — secure psassword generation
+
+Pyperclip — clipboard integration
+
+Exception handling — safer file operations
 ## Features
 
 Generate strong random passwords using letters, numbers, and symbols
@@ -19,19 +32,7 @@ Desktop GUI built with Tkinter
 
 Error handling for missing or invalid data files
 
-## Technologies Used
 
-Python
-
-Tkinter — desktop GUI
-
-JSON — structured local data storage
-
-Random module — secure password generation
-
-Pyperclip — clipboard integration
-
-Exception handling — safer file operations
 
 ## Project Structure
 
